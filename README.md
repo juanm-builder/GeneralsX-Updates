@@ -4,21 +4,23 @@
 
 This is the update channel for **Generals X Launcher** on Apple silicon Macs. It covers Generals, Zero Hour, Reborn and Zombies Nightfall.
 
-**[Nightfall 1.5.2.10](https://github.com/juanm-builder/GeneralsX-Updates/releases/tag/v1.5.2.10)** runs on [GeneralsX 1.5.2](https://github.com/fbraz3/GeneralsX/releases/tag/1.5.2). The multiplayer code is **4497-EE5E-9C7C**. Allow **8 GB free** for installation. The launcher downloads about **544 MB** from an intact 1.5.2.9 installation.
+**[Nightfall 1.5.2.11](https://github.com/juanm-builder/GeneralsX-Updates/releases/tag/v1.5.2.11)** runs on [GeneralsX 1.5.2](https://github.com/fbraz3/GeneralsX/releases/tag/1.5.2). The multiplayer code is **43B0-7298-4E33**. Allow **8 GB free** for installation. The launcher downloads about **76 MB** from an intact 1.5.2.10 installation.
 
 ## Update before playing together
 
 1. Save your game and quit. Keep a copy of any saves or replays you want to use with older versions.
-2. Open the existing Nightfall launcher in Applications. Click **Check for Updates**, then **Install 1.5.2.10**.
+2. Open the existing Nightfall launcher in Applications. Click **Check for Updates**, then **Install 1.5.2.11**.
 3. If the launcher lists running games, save any work before choosing **Quit and Update**. Let it restart.
-4. Compare the **Multiplayer build** code at the top right on every Mac. Click the code to copy it. The codes must match.
+4. Compare the **Multiplayer build** code at the top right on every Mac. Click the code to copy it. The codes must match. To return from an older build, choose **Game Versions…** → **Use Current**.
 5. Pick the same game, map and speed. For LAN, join the host's room. For internet play, use separate GeneralsOnline accounts and the same private custom room. Wait for the map to load and click **Ready**. If the checkmark never appears, click **Ready** again. The host should wait until everyone shows as ready.
 
-## What changed in 1.5.2.10
+## What changed in 1.5.2.11
 
-- **Zombies Nightfall.** All 24 battlefields have wider approaches and about three times the room to build around each headquarters. Start a new match to use the updated terrain. The Battlefield Guide shows the approaches for each start. The final horde spreads across crossings, keeps pressure on the entrances and redirects when a base falls.
-- **Reborn and Zombies.** LAN games retry missed joins and can reuse a working lobby connection if the regular game connection fails. Select either game in the launcher and open **LAN Help** for connection tips and details about recent failures.
-- **Generals and Zero Hour** keep their existing maps and LAN behavior. All four games retain the unit indicator fix from 1.5.2.9.
+**Reborn and Zombies** fix a LAN stall that could interrupt a match several minutes after everyone joined. If one player was unreachable, failed connection checks could fill the queue that other players needed to send orders to the host. The game now drops those checks between retries, limits the space held by undelivered packets and clears old traffic when switching rooms.
+
+Four clients stayed in sync for nine minutes in each game with two guests on backup connections. In a separate Reborn test, two guests regained control after an eight-second interruption and everyone received their next orders. The tests ran on one Mac. See the [release notes and test results](https://github.com/juanm-builder/GeneralsX-Updates/releases/tag/v1.5.2.11) for the test conditions.
+
+Game data and maps match 1.5.2.10. All 24 Zombies battlefields keep their wider approaches and larger building areas. The Battlefield Guide shows the entrances for each starting position.
 
 ## Playing together
 
@@ -42,6 +44,7 @@ Finish your match and click **Game Versions…**. Pick the same row on each Mac.
 
 | Game version | Multiplayer code | What's included |
 | --- | --- | --- |
+| 1.5.2.11 | 43B0-7298-4E33 | Mid-match LAN stall fix in Reborn and Zombies |
 | 1.5.2.10 | 4497-EE5E-9C7C | Wider Zombies battlefields and LAN recovery in Reborn and Zombies |
 | 1.5.2.9 | 126C-A0CB-AEF3 | Unit indicator fix and earlier Zombies terrain |
 | 1.5.2.8 | D3D9-3C6E-FF87 | Last Frontier and diplomacy before the indicator fix |
